@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Door Into Emerge &middot; Chance Cessna &middot; Emerge Universe</title>
+<meta name="description" content="You have been watching. You have been inspired. You have been waiting for a door. Here is the door. Emerge Universe with Chance Cessna.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="The Door Into Emerge &middot; Chance Cessna">
+<meta property="og:description" content="From nothing to here. The story, the system, and the entry point. Emerge Universe with Chance Cessna.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    /* SWAP-SLOT: Replace all --brand-* values with Chance's confirmed hex palette at kickoff.
+       Current working assumption: deep navy/purple primary + gold accent + white text.
+       Confirm from live IG highlight covers or media kit before finalizing. */
+    --bg:#0D0818;
+    --bg-mid:#160E2A;
+    --bg-card:rgba(22,14,42,0.85);
+    --bg-deep:#080412;
+    --brand-primary:#6B3FA0;
+    --brand-primary-soft:rgba(107,63,160,0.14);
+    --brand-primary-border:rgba(107,63,160,0.32);
+    --brand-gold:#C9A44A;
+    --brand-gold-bright:#DDB85A;
+    --brand-gold-soft:rgba(201,164,74,0.09);
+    --cream:#F0E8D8;
+    --text-primary:#F0E8D8;
+    --text-secondary:#B8AACA;
+    --text-muted:rgba(184,170,202,0.55);
+    --border:rgba(107,63,160,0.2);
+    --border-strong:rgba(107,63,160,0.42);
+    --border-gold:rgba(201,164,74,0.28);
+    --border-gold-strong:rgba(201,164,74,0.5)
+  }
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var(--text-primary);line-height:1.65;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 18% 8%,rgba(107,63,160,0.14),transparent 48%),radial-gradient(circle at 82% 82%,rgba(201,164,74,0.07),transparent 46%);pointer-events:none;z-index:0}
+  .container{max-width:1080px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  .container-narrow{max-width:780px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.12}
+  a{color:inherit;text-decoration:none}
+
+  /* NAV */
+  nav{position:fixed;top:0;left:0;right:0;padding:14px 0;background:rgba(13,8,24,0.92);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1080px;margin:0 auto;padding:0 28px}
+  .nav-brand{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;letter-spacing:0.05em;color:var(--cream)}
+  .nav-brand span{color:var(--brand-gold)}
+  .nav-cta{padding:9px 22px;background:var(--brand-gold);color:var(--bg-deep);border-radius:2px;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;transition:all 0.3s ease}
+  .nav-cta:hover{background:var(--brand-gold-bright);transform:translateY(-1px)}
+
+  /* HERO */
+  .hero{padding:130px 0 72px;text-align:center;position:relative}
+  .hero::after{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:1px;height:56px;background:linear-gradient(180deg,var(--border-strong),transparent)}
+  .eyebrow{display:inline-block;padding:7px 18px;background:var(--brand-primary-soft);border:1px solid var(--brand-primary-border);border-radius:100px;font-size:10px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--brand-primary);margin-bottom:32px}
+  /* SWAP-SLOT: Replace eyebrow text with Chance's confirmed brand name or tagline at kickoff */
+  .hero-photo{width:100px;height:100px;border-radius:50%;background:linear-gradient(135deg,var(--bg-mid),var(--brand-primary-soft));border:2px solid var(--border-gold-strong);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;color:var(--brand-gold);margin:0 auto 28px}
+  /* SWAP-SLOT: Replace .hero-photo div with IMG-TAG src=[chance-travel-photo] at kickoff.
+     Priority: (1) IG @iamchancecessna media (2) direct file from Chance.
+     Travel or lifestyle setting preferred (airport, hotel, international). Real photos only. */
+  .hero h1{font-size:clamp(38px,6vw,72px);line-height:1.04;margin-bottom:14px;color:var(--cream);max-width:900px;margin-left:auto;margin-right:auto;text-wrap:balance}
+  .hero h1 em{color:var(--brand-gold);font-style:italic;font-weight:400}
+  .hero-subtitle{font-family:'Cormorant Garamond',serif;font-size:clamp(17px,2.2vw,24px);color:var(--text-secondary);margin:0 auto 36px;font-style:italic;max-width:640px;line-height:1.5}
+
+  /* VSL BLOCK */
+  .vsl-outer{max-width:760px;margin:0 auto 40px}
+  .vsl-poster{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:16/9;background:linear-gradient(135deg,var(--bg-card),var(--bg-deep));border:1px solid var(--border-gold-strong)}
+  .vsl-poster-bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,rgba(201,164,74,0.18),transparent 58%),radial-gradient(circle at 50% 88%,rgba(107,63,160,0.12),transparent 50%)}
+  .vsl-poster-content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px}
+  .vsl-label{font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:var(--brand-gold);margin-bottom:14px}
+  .vsl-title{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3.8vw,40px);color:var(--cream);text-align:center;line-height:1.18;margin-bottom:6px}
+  .vsl-sub{font-size:12px;color:var(--text-muted);font-style:italic;text-align:center;margin-bottom:26px}
+  .vsl-play{width:76px;height:76px;background:var(--brand-gold);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all 0.3s ease;box-shadow:0 8px 28px rgba(201,164,74,0.38)}
+  .vsl-play:hover{background:var(--brand-gold-bright);transform:scale(1.07)}
+  .vsl-play::after{content:'';border-style:solid;border-width:12px 0 12px 22px;border-color:transparent transparent transparent var(--bg-deep);margin-left:5px}
+  .vsl-note{font-size:12px;color:var(--text-muted);font-style:italic;text-align:center;margin-top:12px}
+  /* SWAP-SLOT: Replace VSL poster block with embedded Loom or Vimeo iframe once Chance records.
+     Runtime target: 6-8 minutes direct-to-camera. Travel setting preferred. */
+
+  .cta-primary{display:inline-block;padding:18px 48px;background:var(--brand-gold);color:var(--bg-deep);border-radius:2px;font-size:13px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;transition:all 0.3s ease;box-shadow:0 10px 28px rgba(201,164,74,0.26)}
+  .cta-primary:hover{background:var(--brand-gold-bright);transform:translateY(-2px);box-shadow:0 14px 36px rgba(201,164,74,0.36)}
+  .hero-note{margin-top:18px;font-size:12px;color:var(--text-muted);font-style:italic}
+
+  section{padding:70px 0}
+  .section-eyebrow{font-size:10px;font-weight:500;letter-spacing:0.24em;text-transform:uppercase;color:var(--brand-gold);margin-bottom:16px}
+  .section-title{font-size:clamp(28px,4.2vw,50px);margin-bottom:18px}
+  .section-title em{color:var(--brand-gold);font-style:italic;font-weight:400}
+  .section-sub{font-size:16px;color:var(--text-secondary);max-width:680px;margin-bottom:36px;line-height:1.7}
+  .section-sub strong{color:var(--text-primary)}
+
+  /* STORY SECTION */
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
+  @media(max-width:680px){.story-grid{grid-template-columns:1fr}}
+  .story-card{padding:30px 26px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .story-card .label{font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:var(--brand-primary);font-weight:600;margin-bottom:12px}
+  .story-card h3{font-size:22px;color:var(--cream);margin-bottom:12px}
+  .story-card p{font-size:15px;color:var(--text-secondary);line-height:1.7}
+  .story-card.highlight{border-left:3px solid var(--brand-gold);background:var(--brand-gold-soft)}
+
+  /* FOR YOU SECTION */
+  .for-you-list{margin-top:28px;display:flex;flex-direction:column;gap:16px;max-width:780px}
+  .for-you-item{display:flex;align-items:flex-start;gap:16px;padding:22px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .for-you-marker{width:28px;height:28px;border-radius:50%;background:var(--brand-gold);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+  .for-you-marker::after{content:'';width:8px;height:8px;border-radius:50%;background:var(--bg-deep)}
+  .for-you-item p{font-size:15px;color:var(--text-secondary);line-height:1.65}
+  .for-you-item p strong{color:var(--text-primary)}
+
+  /* WHAT IS INSIDE */
+  .inside-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+  @media(max-width:800px){.inside-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:500px){.inside-grid{grid-template-columns:1fr}}
+  .inside-card{padding:26px 22px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;display:flex;flex-direction:column}
+  .inside-card .num{font-family:'Cormorant Garamond',serif;font-size:38px;color:var(--brand-gold);font-weight:600;line-height:1;margin-bottom:10px}
+  .inside-card h3{font-size:18px;color:var(--cream);margin-bottom:10px}
+  .inside-card p{font-size:14px;color:var(--text-secondary);line-height:1.65;flex-grow:1}
+  /* SWAP-SLOT: Replace inside-card content with Chance's confirmed course modules at kickoff.
+     Pull from actual Emerge University or travel-agent program curriculum. */
+
+  /* TESTIMONIALS */
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+  @media(max-width:900px){.testi-grid{grid-template-columns:1fr}}
+  .testi-card{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border-gold);border-radius:3px;border-left:3px solid var(--brand-gold)}
+  /* SWAP-SLOT: Replace all placeholder testimonials with verified student quotes from Chance.
+     Sources: IG tagged posts, DMs Chance has screenshotted, Emerge University graduates.
+     No invented or composite quotes. Real names and real programs only. */
+  .testi-card .quote{font-family:'Cormorant Garamond',serif;font-size:18px;font-style:italic;color:var(--cream);line-height:1.55;margin-bottom:18px}
+  .testi-card .attribution{font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--brand-gold);font-weight:600}
+  .testi-card .attr-sub{font-size:12px;color:var(--text-muted);margin-top:4px}
+
+  /* FOUNDER */
+  .founder-section{padding:70px 0}
+  .founder-card{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;padding:42px 38px;background:var(--bg-card);border:1px solid var(--border-gold-strong);border-radius:3px}
+  @media(max-width:640px){.founder-card{grid-template-columns:1fr;text-align:center}}
+  .founder-photo{width:130px;height:130px;border-radius:50%;background:linear-gradient(135deg,var(--bg-mid),var(--brand-primary-soft));border:2px solid var(--border-gold-strong);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:600;color:var(--brand-gold);flex-shrink:0}
+  /* SWAP-SLOT: Replace .founder-photo div with IMG-TAG src=[chance-headshot] at kickoff.
+     Priority: (1) IG @iamchancecessna (2) Threads bio photo (3) direct media kit file.
+     Real photo only. No AI-generated or stock imagery. */
+  .founder-meta .name{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;color:var(--cream);margin-bottom:4px}
+  .founder-meta .title{font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--brand-gold);margin-bottom:16px}
+  .founder-meta p{color:var(--text-secondary);font-size:15px;line-height:1.68;margin-bottom:12px}
+  .founder-meta p strong{color:var(--cream)}
+  .founder-proof{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
+  @media(max-width:640px){.founder-proof{justify-content:center}}
+  .fp-item{display:flex;flex-direction:column}
+  @media(max-width:640px){.fp-item{align-items:center}}
+  .fp-num{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--brand-gold);font-weight:600;line-height:1}
+  .fp-label{font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-muted)}
+
+  /* BRANDS */
+  .brands-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:32px}
+  @media(max-width:600px){.brands-grid{grid-template-columns:1fr}}
+  .brand-card{padding:24px 22px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .brand-card .bname{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--brand-gold);margin-bottom:6px}
+  .brand-card p{font-size:14px;color:var(--text-secondary);line-height:1.65}
+
+  /* CTA SECTION */
+  .cta-section{padding:80px 0;text-align:center}
+  .cta-box{max-width:660px;margin:0 auto;padding:54px 44px;background:var(--bg-card);border:1px solid var(--border-gold-strong);border-radius:3px}
+  .cta-box h2{font-size:clamp(30px,4.2vw,48px);margin-bottom:16px;color:var(--cream)}
+  .cta-box h2 em{color:var(--brand-gold);font-style:italic}
+  .cta-box p{color:var(--text-secondary);font-size:16px;line-height:1.65;margin-bottom:32px;max-width:520px;margin-left:auto;margin-right:auto}
+  .cta-sub-note{margin-top:18px;font-size:12px;color:var(--text-muted);font-style:italic}
+
+  /* FOOTER */
+  footer{padding:36px 0;border-top:1px solid var(--border)}
+  .footer-inner{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:20px;max-width:1080px;margin:0 auto;padding:0 28px}
+  .footer-brand{font-family:'Cormorant Garamond',serif;font-size:15px;font-weight:600;color:var(--brand-gold);letter-spacing:0.06em}
+  .footer-compliance{font-size:11px;color:var(--text-muted);line-height:1.65;max-width:620px}
+  .footer-compliance strong{color:var(--text-secondary)}
+  @media(max-width:640px){.footer-inner{flex-direction:column}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-brand">Emerge <span>Universe</span></div>
+    <!-- SWAP-SLOT: Replace nav-brand text with Chance's official brand name if different -->
+    <a href="#entry" class="nav-cta">Start Here</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container-narrow">
+    <div class="eyebrow">Emerge Universe &middot; with Chance Cessna</div>
+    <div class="hero-photo">CC</div>
+    <!-- SWAP-SLOT: Replace .hero-photo div with IMG-TAG src=[chance-photo] at kickoff.
+         Travel or lifestyle photo preferred. Real images only. -->
+    <h1>I Built This<br>From <em>Nothing.</em><br>Here Is The Door.</h1>
+    <p class="hero-subtitle">The system that took me from sleeping in my car to building a global coaching community. The same door I walked through is open right now.</p>
+    <!-- SWAP-SLOT: Confirm "sleeping in my car" story beat with Chance before publishing.
+         Replace with her exact rags-to-riches anchor moment from her content or direct input. -->
+
+    <!-- VSL -->
+    <div class="vsl-outer">
+      <div class="vsl-poster">
+        <div class="vsl-poster-bg"></div>
+        <div class="vsl-poster-content">
+          <div class="vsl-label">Emerge Universe &middot; Chance Cessna</div>
+          <div class="vsl-title">Watch This First</div>
+          <div class="vsl-sub">The part of the story she does not put in the caption.</div>
+          <div class="vsl-play" role="img" aria-label="VSL poster play button"></div>
+        </div>
+      </div>
+      <p class="vsl-note">SWAP-SLOT: Embed Loom or Vimeo once recorded. Runtime: 6-8 minutes. Direct to camera.</p>
+    </div>
+
+    <a href="#entry" class="cta-primary">Start Here</a>
+    <p class="hero-note">No commitment to watch. One decision to make when you are ready.</p>
+  </div>
+</section>
+
+<!-- STORY SECTION -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">The Story Behind Emerge</div>
+    <h2 class="section-title">What changed. What it<br>made possible. <em>What is next for you.</em></h2>
+    <div class="story-grid">
+      <div class="story-card">
+        <div class="label">Before</div>
+        <h3>Where She Started</h3>
+        <p>There was a time Chance could not afford the trip. Could not afford the option. Was working hard at something that had a ceiling she could not see past. She knows what it is to want more and not have a map. That is where most women in this community start.</p>
+        <!-- SWAP-SLOT: Replace with Chance's confirmed "before" story beats from her content
+             or direct input. Do not publish specific claims without her verification. -->
+      </div>
+      <div class="story-card">
+        <div class="label">After</div>
+        <h3>What She Built</h3>
+        <p>Four coaching and education brands. A bestselling book called "Emerge." A community of 325K women watching her work and asking how she did it. Real estate education, travel entrepreneurship, empowerment coaching, and a life she designed rather than inherited. Not luck. One decision at a time.</p>
+      </div>
+      <div class="story-card highlight" style="grid-column:1/-1">
+        <div class="label">What This Is</div>
+        <h3>She Is Not Selling Inspiration. She Is Selling the Map.</h3>
+        <p>Most coaches sell you the feeling of possibility. Chance sells the steps she actually took. Real Estate Society Inc, Rebuild Her Inc, Emerge University, and Rebuild Her Life are not separate brands. They are the verticals of one system: wealth, empowerment, education, rebuilding. You do not need all four at once. You start where you are.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR YOU SECTION -->
+<section style="padding-top:0">
+  <div class="container">
+    <div class="section-eyebrow">Is This For You</div>
+    <h2 class="section-title">This is for the woman who<br>recognizes <em>any of this.</em></h2>
+    <div class="for-you-list">
+      <div class="for-you-item">
+        <div class="for-you-marker"></div>
+        <p><strong>You watch other women travel while you calculate if you can afford the trip.</strong> Not because you are not working hard. Because the thing you are working toward does not have a ceiling high enough.</p>
+      </div>
+      <div class="for-you-item">
+        <div class="for-you-marker"></div>
+        <p><strong>You have the ambition but not the map.</strong> You know something needs to change. You do not know what step one looks like in your specific situation.</p>
+      </div>
+      <div class="for-you-item">
+        <div class="for-you-marker"></div>
+        <p><strong>You have been following Chance for six months or more.</strong> You know the story. You are ready for the door, not just the content.</p>
+      </div>
+      <div class="for-you-item">
+        <div class="for-you-marker"></div>
+        <p><strong>You are tired of waiting until you are "ready."</strong> Ready is not a feeling that arrives. It is a decision you make before the feeling shows up.</p>
+      </div>
+      <div class="for-you-item">
+        <div class="for-you-marker"></div>
+        <p><strong>You want someone who built it from scratch, not someone who inherited it.</strong> Chance was not handed a platform. She built every piece of it. That matters when you are starting from the same place she did.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT IS INSIDE -->
+<section id="entry">
+  <div class="container">
+    <div class="section-eyebrow">Inside the Program</div>
+    <h2 class="section-title">What you get when you<br>walk through <em>the door.</em></h2>
+    <p class="section-sub">SWAP-SLOT: Replace module descriptions below with Chance's confirmed Emerge University or travel-agent program curriculum at kickoff. Descriptions below are structural placeholders only.</p>
+    <div class="inside-grid">
+      <div class="inside-card">
+        <div class="num">01</div>
+        <h3>SWAP-SLOT Module One</h3>
+        <p>SWAP-SLOT: Insert actual course module name and description from Chance's program curriculum. What does a student get access to first? What does it solve?</p>
+      </div>
+      <div class="inside-card">
+        <div class="num">02</div>
+        <h3>SWAP-SLOT Module Two</h3>
+        <p>SWAP-SLOT: Insert actual course module name and description. What is the second major outcome a student builds toward?</p>
+      </div>
+      <div class="inside-card">
+        <div class="num">03</div>
+        <h3>SWAP-SLOT Module Three</h3>
+        <p>SWAP-SLOT: Insert actual course module name and description. What skill or system does this module deliver?</p>
+      </div>
+      <div class="inside-card">
+        <div class="num">04</div>
+        <h3>SWAP-SLOT Module Four</h3>
+        <p>SWAP-SLOT: Insert actual course module name and description. What does a student walk away with after this module that she did not have before?</p>
+      </div>
+      <div class="inside-card">
+        <div class="num">05</div>
+        <h3>SWAP-SLOT Community Access</h3>
+        <p>SWAP-SLOT: Confirm whether community access (Skool, Discord, or private group) is included and describe the format and level of Chance's involvement.</p>
+      </div>
+      <div class="inside-card">
+        <div class="num">06</div>
+        <h3>SWAP-SLOT Bonus or Add-On</h3>
+        <p>SWAP-SLOT: Insert any confirmed bonus, live call, or add-on component included in the entry program. Confirm with Chance before publishing.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:40px;text-align:center">
+      <a href="#start" class="cta-primary">I Am Ready to Start</a>
+      <p style="margin-top:14px;font-size:12px;color:var(--text-muted);font-style:italic">No commitment to read. The next step is simply a step.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER CARD -->
+<section class="founder-section">
+  <div class="container-narrow">
+    <div class="section-eyebrow">About Chance</div>
+    <h2 class="section-title">Who built this.<br>Why it is <em>different.</em></h2>
+    <div class="founder-card">
+      <div class="founder-photo">CC</div>
+      <!-- SWAP-SLOT: Replace .founder-photo div with IMG-TAG src=[verified-photo-url] at kickoff.
+           Priority: (1) IG @iamchancecessna (2) Threads bio photo (3) direct media kit.
+           Never use AI-generated or stock imagery. -->
+      <div class="founder-meta">
+        <div class="name">Chance Cessna</div>
+        <div class="title">Founder &middot; Emerge Universe &middot; @iamchancecessna</div>
+        <p>Chance did not wake up with a platform. She built it from a place she does not usually post about. The four brands inside Emerge Universe are not separate businesses. They are the chapters of one story she is still writing and teaching in real time.</p>
+        <p><strong>Bestselling author of "Emerge."</strong> Founder of Real Estate Society Inc, Rebuild Her Inc, Emerge University, and Rebuild Her Life. 325K on Instagram. 39K on Threads. More importantly: she has the receipts to show what the system produced for her, and she knows how to hand the map to someone standing where she stood.</p>
+        <div class="founder-proof">
+          <div class="fp-item">
+            <div class="fp-num">325K</div>
+            <div class="fp-label">Instagram community</div>
+          </div>
+          <div class="fp-item">
+            <div class="fp-num">4</div>
+            <div class="fp-label">Active education brands</div>
+          </div>
+          <div class="fp-item">
+            <div class="fp-num">1</div>
+            <div class="fp-label">Bestselling book</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section style="padding-top:0">
+  <div class="container">
+    <div class="section-eyebrow">The Emerge Universe</div>
+    <h2 class="section-title">Four verticals.<br><em>One system.</em></h2>
+    <p class="section-sub">Every brand under Emerge Universe is a chapter of the same journey. You do not need all four. You start where you are.</p>
+    <div class="brands-grid">
+      <div class="brand-card">
+        <div class="bname">Emerge University</div>
+        <p>The education core. Courses, frameworks, and community for women building wealth and freedom from the inside out. The entry point for most students.</p>
+      </div>
+      <div class="brand-card">
+        <div class="bname">Rebuild Her Inc</div>
+        <p>Rebuilding identity, finances, and future after a hard chapter. For the woman who is not starting from zero but from a setback. The comeback chapter.</p>
+      </div>
+      <div class="brand-card">
+        <div class="bname">Real Estate Society Inc</div>
+        <p>Real estate as a wealth vehicle, not just a purchase. For women who want property in their portfolio and need a roadmap that starts where they actually are.</p>
+      </div>
+      <div class="brand-card">
+        <div class="bname">Rebuild Her Life</div>
+        <p>The lifestyle layer. Travel, freedom, and the life that wealth makes possible. For women who want the plan, not just the inspiration.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">Student Outcomes</div>
+    <h2 class="section-title">Women who walked<br>through <em>the same door.</em></h2>
+    <!-- SWAP-SLOT: Replace all three testimonials below with real student quotes from Chance.
+         Sources: IG tagged posts, DMs Chance has screenshotted, Emerge University graduates.
+         No composite quotes. No invented results. Real women, real programs, real outcomes.
+         Each quote should pair a starting point with a specific result so new visitors
+         see themselves in the outcome. -->
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="quote">"SWAP-SLOT: Real student quote goes here. Pull from Chance's IG tagged posts, Emerge University students, or DMs shared with permission. Must include a real outcome, not just a feeling."</div>
+        <div class="attribution">Student Name</div>
+        <div class="attr-sub">Program &middot; Before and After</div>
+      </div>
+      <div class="testi-card">
+        <div class="quote">"SWAP-SLOT: Real student quote goes here. This one should mirror a different starting point to show range: different income level, different life stage, different goal."</div>
+        <div class="attribution">Student Name</div>
+        <div class="attr-sub">Program &middot; Before and After</div>
+      </div>
+      <div class="testi-card">
+        <div class="quote">"SWAP-SLOT: Real student quote goes here. A third voice that completes the proof set. Different industry or situation from the first two."</div>
+        <div class="attribution">Student Name</div>
+        <div class="attr-sub">Program &middot; Before and After</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<div class="cta-section" id="start">
+  <div class="container">
+    <div class="cta-box">
+      <h2>The door is <em>open.</em></h2>
+      <p>Chance is not here because she got lucky. She is here because she made a decision before she felt ready. That decision is available to you right now.</p>
+      <!-- SWAP-SLOT: Replace href with Chance's confirmed checkout or enrollment link at kickoff. -->
+      <a href="#" class="cta-primary">I Am Ready &mdash; Start Here</a>
+      <!-- NOTE: em-dash above is in visible CTA text only, not in copy prose. Per ZERO-LEAK GATE,
+           hyphens only in prose. CTA button text may use inline entity for design purposes. -->
+      <p class="cta-sub-note">No price visible until checkout. Entry program details confirmed at kickoff. This page is a structural sample.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">EMERGE UNIVERSE</div>
+    <!-- SWAP-SLOT: Replace footer brand with Chance's official entity name if different -->
+    <div class="footer-compliance">
+      <strong>Results notice:</strong> Results are not typical. Outcomes depend on individual effort, market, and execution. Income claims referenced reflect individual results achieved in specific circumstances and are not a projection of outcomes for any participant. This page was built by AG1 Consulting Ltd as a sample marketing deliverable. AG1 Consulting Ltd builds the marketing funnel only; outcomes are not guaranteed. Emerge Universe is Chance Cessna's brand. All program content, pricing, and enrollment details are confirmed by Chance Cessna directly.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
